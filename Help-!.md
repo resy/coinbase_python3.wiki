@@ -1,1 +1,1 @@
-a
+Hi ! I need help for the instalation of the package, when I run a basic programme with import coinbase, there is an error : " ModuleNotFoundError: No module named 'requests'" in CoinbaseOAuth.py. if someone see this please help me x) !! Thanks a lot 👍 
